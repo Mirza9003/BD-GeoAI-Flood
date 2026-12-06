@@ -1,4 +1,4 @@
-# Geospatial Artificial Intelligence-based Flood Susceptibility Mapping and Urban Flood Risk Assessment in Bangladesh
+# Where floods meet cities: National-scale assessment of flood susceptibility and urban exposure priority in Bangladesh. 
 
 <p align="left">
   <a href="https://tinyurl.com/GeoAIFloodBD">
