@@ -183,7 +183,7 @@ Cambridge, MA, USA
 If you use this repository, figures, or derived outputs, please cite:
 
 **Mukarram, M. M. T., Linderman, M., & Shokrana, M. S. B.**  
-*Geospatial Artificial Intelligence-based Flood Susceptibility Mapping and Urban Flood Risk Assessment: A Machine Learning Framework to Reduce Flood Risk.*
+*Where floods meet cities: National-scale assessment of flood susceptibility and urban exposure priority in Bangladesh.*
 
 ---
 
